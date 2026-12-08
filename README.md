@@ -2,7 +2,7 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=750&lines=Cloud+%26+DevOps+Engineer+%7C+5+Years;AWS+Certified+Solutions+Architect;Kubernetes+%7C+Terraform+%7C+GitOps+Specialist;Automating+Infrastructure+at+Scale)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=750&lines=+%26+DevOps+Engineer+%7C+5+Years;AWS+Certified+Solutions+Architect;Kubernetes+%7C+Terraform+%7C+GitOps+Specialist;Automating+Infrastructure+at+Scale)](https://git.io/typing-svg)
 
 </div>
 
